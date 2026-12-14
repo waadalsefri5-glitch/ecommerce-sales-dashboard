@@ -2,9 +2,6 @@
 
 A practice project from my data analysis bootcamp, built in Excel.
 
-![Dashboard](dashboard.png)
-![Home page](home.png)
-
 ## Tools
 Power Query, Data Model, Pivot Tables, Charts, Slicers
 
